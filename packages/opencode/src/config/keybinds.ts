@@ -60,6 +60,7 @@ const KeybindsSchema = Schema.Struct({
   model_cycle_favorite_reverse: keybind("none", "Previous favorite model"),
   command_list: keybind("ctrl+p", "List available commands"),
   agent_list: keybind("<leader>a", "List agents"),
+  permission_auto_accept_toggle: keybind("none", "Toggle auto-accept for edit permission requests"),
   agent_cycle: keybind("tab", "Next agent"),
   agent_cycle_reverse: keybind("shift+tab", "Previous agent"),
   variant_cycle: keybind("ctrl+t", "Cycle model variants"),
