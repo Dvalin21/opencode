@@ -1,14 +1,16 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "provider": {},
-  "permission": {
-    "edit": {
-      "packages/opencode/migration/*": "deny",
-    },
+  "mcp": {
+    "octopoda": {
+      "type": "remote",
+      "url": "http://127.0.0.1:8000/mcp",
+      "enabled": true
+    }
   },
-  "mcp": {},
-  "tools": {
-    "github-triage": false,
-    "github-pr-search": false,
+  "skills": {
+    "paths": [
+      "/home/keith/.forgeos-agent/skills"
+    ]
   },
+  "model": "opencode/big-pickle"
 }
